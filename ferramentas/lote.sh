@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # lote.sh — roda as demos que faltam, 2 por vez; para em 85% da cota semanal
 R="$(cd "$(dirname "$0")/.." && pwd)"; export R
-. ~/.config/inema/codex-conta.env; export CODEX_HOME
+. ~/.config/arckhe/codex-conta.env; export CODEX_HOME
 um(){ n=$1; e=$2; [ -f "$R/demos/$n/demo.mp4" ] && exit 0
   c=$(python3 "$R/ferramentas/cota.py"); awk "BEGIN{exit !($c>=85)}" && { echo "PAROU $n: cota $c%"; exit 0; }
   echo "$(date +%T) inicio $n (cota $c%)"; "$R/ferramentas/roda.sh" "$n" "$e"; echo "$(date +%T) fim $n (cota $(python3 "$R/ferramentas/cota.py")%)"; }

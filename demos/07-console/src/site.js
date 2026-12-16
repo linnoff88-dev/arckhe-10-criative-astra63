@@ -20,7 +20,7 @@ function titulo(){
     T:'111111/111111/001100/001100/001100/001100/001100/001100'
   };
   let d='';
-  for(let [i,palavra] of ['INEMA','POCKET'].entries()){
+  for(let [i,palavra] of ['ARCKHÉ AI','POCKET'].entries()){
     let x=cel.matches?i*400:0,y=cel.matches?0:i*92;
     for(let ch of palavra){
       tipos[ch].split('/').forEach((linha,j)=>{

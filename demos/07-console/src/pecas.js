@@ -52,7 +52,7 @@ function chip(x,y,w,h,n=10){
     }
   }
   rect(x,y,w,h,3,'#103dbb',branco,1.6);borda(x+3,y+3,w-6,h-6,1,gelo,1);circulo(x+9,y+9,2,gelo);
-  if(w>60){texto('INEMA',x+w/2,y+h/2-5,11,gelo,2);texto('IP–08',x+w/2,y+h/2+9,7,gelo,1)}
+  if(w>60){texto('ARCKHÉ AI',x+w/2,y+h/2-5,11,gelo,2);texto('IP–08',x+w/2,y+h/2+9,7,gelo,1)}
 }
 function placa(){
   rect(12,12,376,582,[22,22,76,22],'#0742d3ee',branco,2.6);
@@ -118,7 +118,7 @@ function carcaca(furos=false){
     linha([53,289+i*3.4,126,289+i*3.4],i===0?branco:ceu,i===0?1.4:1);
     linha([275,289+i*3.4,344,289+i*3.4],i===0?branco:ceu,i===0?1.4:1);
   }
-  texto('INEMA',200,294,17,branco,4,'Arial, sans-serif',900);
+  texto('ARCKHÉ AI',200,294,17,branco,4,'Arial, sans-serif',900);
   for(let [a,b] of [[28,333],[372,333],[28,578],[320,586]])parafuso(a,b,4.6);
   for(let i=0;i<2;i++){
     for(let j=0;j<6;j++){
@@ -177,7 +177,7 @@ function cartucho(){
   for(let i=0;i<6;i++)linha([88,51+i*4,312,51+i*4],gelo);
   rect(96,82,208,123,9,'#082faf',branco,1.65);
   trama(105,91,190,104,'#b3eaff42',7);
-  texto('INEMA',200,132,24,branco,3,'Arial',900);
+  texto('ARCKHÉ AI',200,132,24,branco,3,'Arial',900);
   texto('P O C K E T',200,159,14,gelo);
   rect(97,217,206,47,5,'#112e9c',gelo,1.7);
   for(let j=0;j<20;j++)rect(103+9.9*j,225,6,34,2,'#7cb8ff',branco,1.1)

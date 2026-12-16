@@ -183,7 +183,7 @@ function pilhas(){
       rect(-11,-h-8,22,8,1,'#8db7ff',gelo,1.1);tampa(-h-8,11,'#99c8ff');
     }else tampa(-h,20,'#296de6',.9);
     texto('+',0,(i?1:-1)*(h-22),23);texto('−',0,(i?-1:1)*(h-18),22);
-    desloca(0,i?-12:12,i?pi/2:-pi/2,()=>texto('INEMA',0,0,16,branco,2.3));
+    desloca(0,i?-12:12,i?pi/2:-pi/2,()=>texto('ARCKHÉ AI',0,0,16,branco,2.3));
     c.restore();
   }
 }

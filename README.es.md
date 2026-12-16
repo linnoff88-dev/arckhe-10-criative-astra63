@@ -1,6 +1,6 @@
 # 10 Criative Astra 6.3 · Un texto se convierte en juego, película o sitio web
 
-[![Un texto se convierte en un mundo: diez resultados de GPT-6.3 Astra](guia/assets/banner-es.jpg)](https://inematds.github.io/10-criative-astra63/guia/es/)
+[![Un texto se convierte en un mundo: diez resultados de GPT-6.3 Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@ Diez pedidos listos para que GPT-6.3 Astra, la IA de OpenAI, cree un juego, una 
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/10-criative-astra63/guia/es/**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-10-criative-astra63/guia/es/**
 
-Abrir en el navegador: [carrera](https://inematds.github.io/10-criative-astra63/demos/01-corrida/) · [sitio web](https://inematds.github.io/10-criative-astra63/demos/05-site/) · [consola](https://inematds.github.io/10-criative-astra63/demos/07-console/) · [casa](https://inematds.github.io/10-criative-astra63/demos/10-casa/)
+Abrir en el navegador: [carrera](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/01-corrida/) · [sitio web](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/05-site/) · [consola](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/07-console/) · [casa](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/10-casa/)
 
 <!-- VIDEO: 10-criative-astra63 -->
 
@@ -32,7 +32,7 @@ Abre [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copia un pedido y pégalo en Codex, en 
 | 6 | Sumar los tiempos | `python3 ferramentas/resumo.py` | ⚙️ script |
 | 7 | Generar los pedidos para copiar | `python3 ferramentas/kit.py` | ⚙️ script |
 
-Los scripts y `ferramentas/regras.txt` usan rutas y programas de la máquina de INEMA (voz local, cola de la tarjeta gráfica). En otra computadora, ajústalos o pega solo el pedido.
+Los scripts y `ferramentas/regras.txt` usan rutas y programas de la máquina de ARCKHÉ AI (voz local, cola de la tarjeta gráfica). En otra computadora, ajústalos o pega solo el pedido.
 
 ## Qué hay en la carpeta
 
@@ -46,4 +46,4 @@ Los scripts y `ferramentas/regras.txt` usan rutas y programas de la máquina de 
 
 Para jugar en tu computadora: `python3 -m http.server 8000` en la raíz y abre `http://localhost:8000/demos/01-corrida/`.
 
-Proyectos y cursos gratuitos: https://inema.club
+Proyectos y cursos gratuitos: https://arckhe

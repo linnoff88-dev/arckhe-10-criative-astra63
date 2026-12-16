@@ -2,7 +2,7 @@
 # roda.sh <NN-nome> [esforco] — roda um prompt no GPT-6.3 Astra pelo Codex (assinatura)
 set -uo pipefail
 R="$(cd "$(dirname "$0")/.." && pwd)"; N=$1; E=${2:-xhigh}; D="$R/demos/$N"; mkdir -p "$D"
-. ~/.config/inema/codex-conta.env; export CODEX_HOME; unset OPENAI_API_KEY ANTHROPIC_API_KEY OPENROUTER_API_KEY
+. ~/.config/arckhe/codex-conta.env; export CODEX_HOME; unset OPENAI_API_KEY ANTHROPIC_API_KEY OPENROUTER_API_KEY
 P="$(cat "$R/prompts/$N.txt")
 
 $(cat "$R/ferramentas/regras.txt")"

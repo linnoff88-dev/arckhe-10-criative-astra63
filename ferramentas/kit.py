@@ -18,7 +18,7 @@ EXTRA={'05-site':[('ponha o formulário de coleta acima da cena e deixe os dois 
 '06-sala':[('No demo.mp4: a referência ao lado do render no mesmo ângulo e depois um passeio de câmera do sofá até a mesa de jantar.','Entregue um vídeo com a foto ao lado do render no mesmo ângulo e depois um passeio de câmera pelo ambiente.'),('em direção à janela','para dentro do ambiente'),('sem tirar do lugar sofá, tapete e luminária','sem tirar os móveis do lugar')],
 '10-casa':[('No demo.mp4: andar','Grave um vídeo curto: andar')],
 '03-lancamento':[('"ASTRA 6.3 · feito com um pedido"','"[NOME DO SEU PRODUTO]"')],
-'07-console':[('o "INEMA POCKET"','o "[NOME DO SEU APARELHO]"')]}
+'07-console':[('o "ARCKHÉ AI POCKET"','o "[NOME DO SEU APARELHO]"')]}
 FIM='''Regras:
 - Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
 - Se faltar um programa, explique qual e peça permissão antes de instalar.

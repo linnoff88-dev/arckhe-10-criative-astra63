@@ -1,4 +1,4 @@
-# INEMA POCKET
+# ARCKHÉ AI POCKET
 
 O site funciona com `index.html`, `estilo.css` e a pasta `src/`. Os arquivos estão prontos para um servidor estático. Consulte [NOTAS.md](NOTAS.md) para conhecer os jogos e os controles.
 

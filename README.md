@@ -1,6 +1,6 @@
 # 10 Criative Astra 6.3 · Um texto vira jogo, filme ou site
 
-[![Um texto vira um mundo: dez resultados do GPT-6.3 Astra](guia/assets/banner.jpg)](https://inematds.github.io/10-criative-astra63/guia/)
+[![Um texto vira um mundo: dez resultados do GPT-6.3 Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@ Dez pedidos prontos para o GPT-6.3 Astra, a IA da OpenAI, criar jogo, filme, des
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/10-criative-astra63/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-10-criative-astra63/guia/**
 
-Abrir no navegador: [corrida](https://inematds.github.io/10-criative-astra63/demos/01-corrida/) · [site](https://inematds.github.io/10-criative-astra63/demos/05-site/) · [console](https://inematds.github.io/10-criative-astra63/demos/07-console/) · [casa](https://inematds.github.io/10-criative-astra63/demos/10-casa/)
+Abrir no navegador: [corrida](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/01-corrida/) · [site](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/05-site/) · [console](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/07-console/) · [casa](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/10-casa/)
 
 <!-- VIDEO: 10-criative-astra63 -->
 
@@ -32,7 +32,7 @@ Abra [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copie um pedido e cole no Codex, numa p
 | 6 | Somar os tempos | `python3 ferramentas/resumo.py` | ⚙️ script |
 | 7 | Gerar os pedidos para copiar | `python3 ferramentas/kit.py` | ⚙️ script |
 
-Os scripts e o `ferramentas/regras.txt` usam caminhos e programas da máquina do INEMA (voz local, fila da placa de vídeo). Em outro computador, ajuste ou cole só o pedido.
+Os scripts e o `ferramentas/regras.txt` usam caminhos e programas da máquina do ARCKHÉ AI (voz local, fila da placa de vídeo). Em outro computador, ajuste ou cole só o pedido.
 
 ## O que tem na pasta
 
@@ -46,4 +46,4 @@ Os scripts e o `ferramentas/regras.txt` usam caminhos e programas da máquina do
 
 Para jogar no seu computador: `python3 -m http.server 8000` na raiz e abra `http://localhost:8000/demos/01-corrida/`.
 
-Projetos e cursos gratuitos: https://inema.club
+Projetos e cursos gratuitos: https://arckhe

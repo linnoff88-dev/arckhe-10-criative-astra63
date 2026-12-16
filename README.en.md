@@ -1,6 +1,6 @@
 # 10 Criative Astra 6.3 · One text becomes a game, a film or a website
 
-[![A text becomes a world: ten results from GPT-6.3 Astra](guia/assets/banner-en.jpg)](https://inematds.github.io/10-criative-astra63/guia/en/)
+[![A text becomes a world: ten results from GPT-6.3 Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@ Ten ready-made prompts for GPT-6.3 Astra, OpenAI's AI, to create a game, a film,
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/10-criative-astra63/guia/en/**
+Full guide: **https://linnoff88-dev.github.io/arckhe-10-criative-astra63/guia/en/**
 
-Open in the browser: [racing](https://inematds.github.io/10-criative-astra63/demos/01-corrida/) · [website](https://inematds.github.io/10-criative-astra63/demos/05-site/) · [console](https://inematds.github.io/10-criative-astra63/demos/07-console/) · [house](https://inematds.github.io/10-criative-astra63/demos/10-casa/)
+Open in the browser: [racing](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/01-corrida/) · [website](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/05-site/) · [console](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/07-console/) · [house](https://linnoff88-dev.github.io/arckhe-10-criative-astra63/demos/10-casa/)
 
 <!-- VIDEO: 10-criative-astra63 -->
 
@@ -32,7 +32,7 @@ Open [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copy a prompt and paste it into Codex, 
 | 6 | Add up the times | `python3 ferramentas/resumo.py` | ⚙️ script |
 | 7 | Generate the prompts to copy | `python3 ferramentas/kit.py` | ⚙️ script |
 
-The scripts and `ferramentas/regras.txt` use paths and programs from the INEMA machine (local voice, graphics card queue). On another computer, adjust them or paste only the prompt.
+The scripts and `ferramentas/regras.txt` use paths and programs from the ARCKHÉ AI machine (local voice, graphics card queue). On another computer, adjust them or paste only the prompt.
 
 ## What's in the folder
 
@@ -46,4 +46,4 @@ The scripts and `ferramentas/regras.txt` use paths and programs from the INEMA m
 
 To play on your computer: `python3 -m http.server 8000` in the root folder and open `http://localhost:8000/demos/01-corrida/`.
 
-Free projects and courses: https://inema.club
+Free projects and courses: https://arckhe
